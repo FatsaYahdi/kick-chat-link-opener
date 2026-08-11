@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body {
+      width: 200px;
+      font-family: system-ui, sans-serif;
+      padding: 12px;
+      background: #0e0e10;
+      color: #f0f0f0;
+    }
+    h1 {
+      font-size: 14px;
+      margin: 0 0 10px;
+    }
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Kick Link Opener</h1>
+  <div class="row">
+    <label for="enabled">Enabled</label>
+    <input type="checkbox" id="enabled" />
+  </div>
+  <div class="row">
+    <label for="openTab">Standard Tab</label>
+    <input type="checkbox" id="openTab" />
+  </div>
+  <div class="row">
+    <label for="openIncognito">Incognito Window</label>
+    <input type="checkbox" id="openIncognito" />
+  </div>
+  <p style="text-align:center; font-size:10px; color:#555; margin: 8px 0 0;">Made by saki</p>
+  <script src="popup.js"></script>
+</body>
+
+</html>

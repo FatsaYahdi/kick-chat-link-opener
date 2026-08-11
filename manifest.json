@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Link Opener Kick (Chrome)",
+  "version": "1.0.0",
+  "description": "Auto-opens chat links on Kick.com in standard and incognito tabs.",
+  "permissions": ["storage", "tabs"],
+  "incognito": "spanning",
+  "host_permissions": ["https://kick.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://kick.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "ic.png",
+      "48": "ic.png",
+      "128": "ic.png"
+    }
+  },
+  "icons": {
+    "16": "ic.png",
+    "48": "ic.png",
+    "128": "ic.png"
+  }
+}
