@@ -5,7 +5,7 @@ This extension opens links from Kick chat automatically. You can open links in s
 ## Installation
 
 1. Open your terminal.
-2. Run `git clone <repository-url>` to clone the repository.
+2. Run `git clone https://github.com/FatsaYahdi/kick-chat-link-opener` to clone the repository.
 3. Open the Google Chrome browser.
 4. Go to `chrome://extensions`.
 5. Turn on **Developer mode**.
